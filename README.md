@@ -1,0 +1,1 @@
+this is the first ML project with the breast cancer dataset. I use Logistic Regression and Random Forest Classifier and choose the Logistic Regression as the best Classifier here. I used Gradio as UI.
